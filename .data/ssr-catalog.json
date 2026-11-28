@@ -1,0 +1,255 @@
+{
+  "generatedAt": "2026-11-28T20:33:24.873Z",
+  "source": "build-time-ssr-catalog",
+  "currencies": [
+    "AUD",
+    "USD",
+    "GBP",
+    "EUR",
+    "ZAR",
+    "SLE"
+  ],
+  "defaultCurrency": "AUD",
+  "shippingFee": 0,
+  "productCount": 11,
+  "products": [
+    {
+      "id": 101,
+      "sku": "LM-AUD-01",
+      "slug": "premium-wireless-headphones",
+      "name": "Premium Wireless Headphones",
+      "type": "variable",
+      "price": "159.99",
+      "regular_price": "199.99",
+      "stock_status": "instock",
+      "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/src/assets/images/prod_headphones_1795814193517.jpg",
+      "additional_image_link": [
+        "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/src/assets/images/cat_electronics_1795814192567.jpg"
+      ],
+      "variations": [
+        {
+          "id": 1011,
+          "sku": "LM-AUD-01-GLD",
+          "price": "159.99",
+          "regular_price": "199.99",
+          "stock_status": "instock",
+          "attributes": [
+            {
+              "id": 1,
+              "name": "Color",
+              "option": "Obsidian Gold"
+            }
+          ],
+          "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/src/assets/images/prod_headphones_1795814193517.jpg"
+        },
+        {
+          "id": 1012,
+          "sku": "LM-AUD-01-CHR",
+          "price": "169.99",
+          "regular_price": "199.99",
+          "stock_status": "instock",
+          "attributes": [
+            {
+              "id": 1,
+              "name": "Color",
+              "option": "Matte Charcoal"
+            }
+          ],
+          "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/src/assets/images/prod_headphones_1795814193517.jpg"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "sku": "LM-WTC-02",
+      "slug": "smart-fitness-watch",
+      "name": "Smart Fitness Watch",
+      "type": "variable",
+      "price": "129.99",
+      "regular_price": "149.99",
+      "stock_status": "instock",
+      "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/src/assets/images/prod_smartwatch_1795814195058.jpg",
+      "additional_image_link": [],
+      "variations": [
+        {
+          "id": 1021,
+          "sku": "LM-WTC-02-SAD",
+          "price": "129.99",
+          "regular_price": "149.99",
+          "stock_status": "instock",
+          "attributes": [
+            {
+              "id": 1,
+              "name": "Color",
+              "option": "Saddle Gold"
+            }
+          ],
+          "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/src/assets/images/prod_smartwatch_1795814195058.jpg"
+        },
+        {
+          "id": 1022,
+          "sku": "LM-WTC-02-BLK",
+          "price": "124.99",
+          "regular_price": "149.99",
+          "stock_status": "instock",
+          "attributes": [
+            {
+              "id": 1,
+              "name": "Color",
+              "option": "Obsidian Black"
+            }
+          ],
+          "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/src/assets/images/prod_smartwatch_1795814195058.jpg"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "sku": "LM-AUD-03",
+      "slug": "wireless-earbuds-pro",
+      "name": "Wireless Earbuds Pro",
+      "type": "simple",
+      "price": "74.99",
+      "regular_price": "99.99",
+      "stock_status": "instock",
+      "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/assets/products/earbuds.svg",
+      "additional_image_link": [],
+      "variations": []
+    },
+    {
+      "id": 104,
+      "sku": "LM-CAM-04",
+      "slug": "4k-digital-camera",
+      "name": "4K Digital Camera",
+      "type": "simple",
+      "price": "245.99",
+      "regular_price": "299.99",
+      "stock_status": "instock",
+      "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/src/assets/images/prod_camera_1795814195217.jpg",
+      "additional_image_link": [],
+      "variations": []
+    },
+    {
+      "id": 105,
+      "sku": "LM-FSH-05",
+      "slug": "leather-backpack",
+      "name": "Leather Backpack",
+      "type": "variable",
+      "price": "89.99",
+      "regular_price": "89.99",
+      "stock_status": "instock",
+      "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/assets/products/backpack.svg",
+      "additional_image_link": [],
+      "variations": [
+        {
+          "id": 1051,
+          "sku": "LM-FSH-05-16L",
+          "price": "89.99",
+          "regular_price": "89.99",
+          "stock_status": "instock",
+          "attributes": [
+            {
+              "id": 2,
+              "name": "Size",
+              "option": "Everyday 16L"
+            }
+          ],
+          "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/assets/products/backpack.svg"
+        },
+        {
+          "id": 1052,
+          "sku": "LM-FSH-05-22L",
+          "price": "109.99",
+          "regular_price": "109.99",
+          "stock_status": "instock",
+          "attributes": [
+            {
+              "id": 2,
+              "name": "Size",
+              "option": "Travel 22L"
+            }
+          ],
+          "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/assets/products/backpack.svg"
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "sku": "LM-FSH-06",
+      "slug": "designer-sunglasses",
+      "name": "Designer Sunglasses",
+      "type": "simple",
+      "price": "79.99",
+      "regular_price": "79.99",
+      "stock_status": "instock",
+      "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/assets/products/sunglasses.svg",
+      "additional_image_link": [],
+      "variations": []
+    },
+    {
+      "id": 107,
+      "sku": "LM-FSH-07",
+      "slug": "analog-watch",
+      "name": "Analog Watch",
+      "type": "simple",
+      "price": "129.99",
+      "regular_price": "129.99",
+      "stock_status": "instock",
+      "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/assets/products/watch.svg",
+      "additional_image_link": [],
+      "variations": []
+    },
+    {
+      "id": 108,
+      "sku": "LM-HOM-08",
+      "slug": "travel-mug",
+      "name": "Travel Mug",
+      "type": "simple",
+      "price": "29.99",
+      "regular_price": "29.99",
+      "stock_status": "instock",
+      "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/assets/products/travel-mug.svg",
+      "additional_image_link": [],
+      "variations": []
+    },
+    {
+      "id": 109,
+      "sku": "LM-HOM-09",
+      "slug": "sculpted-boucle-lounge-chair",
+      "name": "Sculpted Bouclé Lounge Chair",
+      "type": "simple",
+      "price": "549.00",
+      "regular_price": "649.00",
+      "stock_status": "instock",
+      "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/src/assets/images/cat_home_living_1795814193885.jpg",
+      "additional_image_link": [],
+      "variations": []
+    },
+    {
+      "id": 110,
+      "sku": "LM-FSH-10",
+      "slug": "atelier-structured-calfskin-tote",
+      "name": "Atelier Structured Calfskin Tote",
+      "type": "simple",
+      "price": "256.00",
+      "regular_price": "320.00",
+      "stock_status": "instock",
+      "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/src/assets/images/cat_fashion_1795814193598.jpg",
+      "additional_image_link": [],
+      "variations": []
+    },
+    {
+      "id": 111,
+      "sku": "LM-ELC-11",
+      "slug": "studio-titanium-desk-kit",
+      "name": "Studio Titanium Desk Kit",
+      "type": "simple",
+      "price": "119.00",
+      "regular_price": "119.00",
+      "stock_status": "instock",
+      "image_link": "https://ais-dev-c3p4eq5beopjin5ipothtn-260213410380.asia-southeast1.run.app/src/assets/images/cat_electronics_1795814192567.jpg",
+      "additional_image_link": [],
+      "variations": []
+    }
+  ]
+}

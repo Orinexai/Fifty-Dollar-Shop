@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F4EFE6"/>
+  <ellipse cx="400" cy="490" rx="180" ry="24" fill="#000" opacity="0.1"/>
+  <!-- Charging Case -->
+  <rect x="275" y="210" width="250" height="240" rx="56" fill="#FFFFFF" stroke="#E2DDD3" stroke-width="4"/>
+  <path d="M275 300 H525" stroke="#E5DFD5" stroke-width="3"/>
+  <rect x="360" y="293" width="80" height="14" rx="7" fill="#D4B483"/>
+  <circle cx="400" cy="340" r="5" fill="#D4B483"/>
+  <!-- Left Earbud -->
+  <ellipse cx="345" cy="220" rx="34" ry="42" fill="#FFFFFF" stroke="#DCD6CA" stroke-width="3"/>
+  <rect x="332" y="245" width="24" height="68" rx="12" fill="#FFFFFF" stroke="#DCD6CA" stroke-width="3"/>
+  <circle cx="340" cy="212" r="10" fill="#18181B"/>
+  <rect x="336" y="302" width="16" height="10" rx="4" fill="#D4B483"/>
+  <!-- Right Earbud -->
+  <ellipse cx="455" cy="220" rx="34" ry="42" fill="#FFFFFF" stroke="#DCD6CA" stroke-width="3"/>
+  <rect x="444" y="245" width="24" height="68" rx="12" fill="#FFFFFF" stroke="#DCD6CA" stroke-width="3"/>
+  <circle cx="460" cy="212" r="10" fill="#18181B"/>
+  <rect x="448" y="302" width="16" height="10" rx="4" fill="#D4B483"/>
+</svg>

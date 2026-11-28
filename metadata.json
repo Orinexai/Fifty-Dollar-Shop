@@ -1,0 +1,6 @@
+{
+  "name": "VÉRON — Curated WooCommerce Storefront",
+  "description": "Premium modern eCommerce storefront powered dynamically by the WooCommerce REST API across three curated departments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

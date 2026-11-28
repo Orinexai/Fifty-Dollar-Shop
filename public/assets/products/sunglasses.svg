@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F4EFE6"/>
+  <ellipse cx="400" cy="430" rx="220" ry="20" fill="#000" opacity="0.1"/>
+  <!-- Temple Arms -->
+  <path d="M185 265 L265 210 L565 210" stroke="#18181B" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M615 265 L535 215" stroke="#18181B" stroke-width="12" stroke-linecap="round"/>
+  <!-- Bridge -->
+  <path d="M368 272 C385 256, 415 256, 432 272" stroke="#D4B483" stroke-width="9" stroke-linecap="round"/>
+  <!-- Left Frame & Lens -->
+  <rect x="175" y="248" width="195" height="145" rx="52" fill="#18181B" stroke="#D4B483" stroke-width="4"/>
+  <rect x="187" y="260" width="171" height="121" rx="42" fill="#2A2A32"/>
+  <path d="M210 280 L280 355" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" opacity="0.14"/>
+  <!-- Right Frame & Lens -->
+  <rect x="430" y="248" width="195" height="145" rx="52" fill="#18181B" stroke="#D4B483" stroke-width="4"/>
+  <rect x="442" y="260" width="171" height="121" rx="42" fill="#2A2A32"/>
+  <path d="M465 280 L535 355" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" opacity="0.14"/>
+</svg>

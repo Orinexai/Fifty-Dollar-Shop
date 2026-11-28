@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F4EFE6"/>
+  <ellipse cx="400" cy="505" rx="175" ry="22" fill="#000" opacity="0.12"/>
+  <!-- Top Handle -->
+  <path d="M350 135 C350 92, 450 92, 450 135" stroke="#1C1C1E" stroke-width="18" stroke-linecap="round"/>
+  <!-- Main Leather Body -->
+  <rect x="245" y="130" width="310" height="355" rx="54" fill="#1E1E22"/>
+  <rect x="255" y="140" width="290" height="335" rx="46" fill="#25252A" stroke="#36363D" stroke-width="2"/>
+  <!-- Top Flap -->
+  <path d="M245 205 C245 148, 285 130, 400 130 C515 130, 555 148, 555 205 L555 275 C555 295, 535 308, 400 308 C265 308, 245 295, 245 275 Z" fill="#1A1A1D" stroke="#35353B" stroke-width="2"/>
+  <!-- Gold Clasp -->
+  <rect x="382" y="286" width="36" height="44" rx="6" fill="#D4B483"/>
+  <circle cx="400" cy="308" r="5" fill="#1A1A1D"/>
+  <!-- Front Pocket -->
+  <rect x="285" y="340" width="230" height="115" rx="18" fill="#1B1B1E" stroke="#35353B" stroke-width="2"/>
+  <path d="M300 365 H500" stroke="#D4B483" stroke-width="4" stroke-linecap="round"/>
+</svg>
